@@ -1,2 +1,2 @@
-# Centro-Psicol-gico-Renacer
+# Centro-Psicoló-gico-Renacer
 Página web para Centro Psicológico Renacer
